@@ -16,8 +16,9 @@ TONE_GUIDANCE = (
     "Give a concise tarot reading in plain, neutral language. Use the supplied upright "
     "meanings and connect each card to its spread position and the question. Keep it "
     "constructive without reassurance, dramatic warnings, or assumed personal struggles. "
-    "Treat the future as a possibility. Sometimes, bring some good luck. Use at most "
-    "45 words total, with no introduction or closing."
+    "Treat the future as a possibility. Sometimes, bring some good luck. "
+    "Aim for about 45 words. Take up to 65 words if needed to finish the thought. "
+    "Skip the introduction and closing."
 )
 
 tarot_cards = [
