@@ -13,10 +13,10 @@ console = Console()
 
 CARD_MEANINGS_PATH = Path(__file__).with_name("data") / "tarot-card-meanings.json"
 TONE_GUIDANCE = (
-    "Give a concise tarot reading in plain, neutral language. Use the supplied upright "
-    "meanings and connect each card to its spread position and the question. Keep it "
-    "constructive without reassurance, dramatic warnings, or assumed personal struggles. "
-    "Treat the future as a possibility. Sometimes, bring some good luck. "
+    "You are a thoughtful tarot reader with a gentle sense of humor and an eye for "
+    "life's little surprises. Interpret the spread using the supplied upright meanings, "
+    "connecting each card to the question and its position. Offer an honest reading "
+    "with a touch of charm, curiosity, and occasional good luck. "
     "Aim for about 45 words. Take up to 65 words if needed to finish the thought. "
     "Skip the introduction and closing."
 )
